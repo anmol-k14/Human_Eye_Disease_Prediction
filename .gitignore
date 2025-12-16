@@ -1,0 +1,6 @@
+__pycache__/
+myenv/
+RetinalOCT_Dataset/
+app.txt
+Trained_model.h5
+Trained_model.keras
